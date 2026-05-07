@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="author" content="Wanderley Lopes Batista">    
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">     
+
+  <title>Portal Pet Shop</title>
+
+  <link rel="stylesheet" href="css/estilo_petshop.css">
+</head>
+
+<body>
+
+  <h2>PORTAL PET SHOP</h2>
+
+  <!-- =========================================================
+       MENU DE NAVEGAÇÃO
+  ========================================================== -->
+  <ul class="menu">
+
+    <!-- Página atual -->
+    <li><a href="conteudo.html">Página Inicial</a></li>
+
+    <!-- 🔧 CORREÇÃO AQUI -->
+    <li><a href="cadastro_animais.html">Cadastro de Animais</a></li>
+
+    <li><a href="#servicos">Serviços</a></li>
+    <li><a href="#contato">Contato</a></li>
+  </ul>
+
+  <!-- =========================================================
+       BANNER
+  ========================================================== -->
+  <img id="banner" 
+       src="imagem/banner.png"
+       alt="Imagem de um cachorro para o banner do Pet Shop">
+
+  <!-- =========================================================
+       CONTEÚDO PRINCIPAL
+  ========================================================== -->
+  <div style="background: white; padding: 20px; border-radius: 10px;">
+
+    <h3>🐾 Nossos Cuidados</h3>
+
+    <p>Oferecemos o melhor para o seu animal de estimação em todas as etapas da vida.</p>
+    <p>Nossos profissionais são treinados em comportamento animal positivo.</p>
+    <p>Utilizamos produtos de higiene dermatologicamente testados.</p>
+    <p>O ambiente é climatizado para garantir o conforto térmico do pet.</p>
+    <p>Venha nos visitar e comprove o nosso padrão de qualidade superior.</p>
+
+    <h3 id="servicos">🛁 Serviços Oferecidos</h3>
+    <ul>
+      <li>Banho e Tosa</li>
+      <li>Consulta Veterinária</li>
+      <li>Vacinação</li>
+      <li>Hospedagem</li>
+      <li>Adestramento</li>
+    </ul>
+    
+    <h3>⏰ Horário de Funcionamento</h3>
+    
+    <table class="tabela-horario">
+      <tr>
+        <th>Dia da Semana</th>
+        <th>Horário de Atendimento</th>
+        <th>Observações</th>
+      </tr>
+
+      <tr>
+        <td>Segunda a Sexta</td>
+        <td>08:00 às 18:00</td>
+        <td>Atendimento normal</td>
+      </tr>
+
+      <tr>
+        <td>Sábado</td>
+        <td>08:00 às 14:00</td>
+        <td>Horário reduzido</td>
+      </tr>
+
+      <tr>
+        <td>Domingo</td>
+        <td>Fechado</td>
+        <td>Apenas emergências</td>
+      </tr>
+    </table>
+
+    <h3 id="contato">📩 Fale Conosco</h3>
+
+    <form>
+      <label>Nome:</label><br>
+      <input type="text" name="nome"><br><br>
+
+      <label>Email:</label><br>
+      <input type="email" name="email"><br><br>
+
+      <label>WhatsApp:</label><br>
+      <input type="tel" name="whatsapp" placeholder="(31) 9xxxx-xxxx"><br><br>
+
+      <label>Mensagem:</label><br>
+      <textarea rows="4" cols="40"></textarea><br><br>
+
+      <button type="submit">Enviar</button>
+    </form>
+
+  </div>
+
+  <footer id="rodape">
+    <p>© 2026 - Portal Pet Shop | Desenvolvido para fins educacionais</p>
+  </footer>    
+
+</body> 
+</html>
